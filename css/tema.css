@@ -1101,6 +1101,38 @@ section.cover .inner .foot .prime-title {}
     background: rgba(var(--background-tertiary-rgb), .75);
 }
 
+/* Bride contact links: keep labels readable on desktop and mobile. */
+.couple-info.bride .couple-link-wrap {
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.couple-info.bride .couple-link {
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.couple-info.bride .couple-link span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.couple-info.bride .couple-link i {
+    flex-shrink: 0;
+}
+
+@media (max-width: 559px) {
+    .couple-info.bride .couple-link-wrap {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .couple-info.bride .couple-link {
+        max-width: 100%;
+        padding: 8px 12px;
+    }
+}
+
 /* Separator */
 .separator-wrap {
     width: 100%;
